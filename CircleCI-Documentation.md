@@ -14,8 +14,8 @@ Depending on the build target, cloudformation will deploy or update a different 
 #### Feature Branch
 Deploys or updates a stack named `CodesplainFeature-{branch_name}` based on the current template described in `featureBranchDeploy.yaml`
 #### Master Branch
-Runs `update-stack` on the `CodesplainDev` stack (api.codesplain.io/dev)
-Runs `update-stack` on the `Codesplain-Local` stack (api.codesplain.io/sandbox)
+- Runs `update-stack` on the `CodesplainDev` stack (api.codesplain.io/dev)   
+- Runs `update-stack` on the `Codesplain-Local` stack (api.codesplain.io/sandbox)   
 (Currently will not update the templates, working on this now)
 #### Tag
 (Currently doesn't deploy any stack, only publishes lambda zips, working on this now)

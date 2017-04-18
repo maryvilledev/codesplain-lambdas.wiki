@@ -2,11 +2,11 @@
 
 ### Deploy Lambda Source
 `publish` script zips up node/python source code and deploys to appropriate S3 path
-#####Feature Branch
+#### Feature Branch
 `sandbox/{branch_name}/`
-##### Master
+#### Master
 `dev/{commit_sha}/`
-##### Tag
+#### Tag
 `{version}/`
 
 ### Deploy API
